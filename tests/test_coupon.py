@@ -60,6 +60,7 @@ class CouponTests(unittest.TestCase):
             check=True,
         )
         cls.cut = ET.parse(cls.output / "coupon.cut.svg").getroot()
+        cls.preview = ET.parse(cls.output / "coupon.preview.svg").getroot()
         cls.contours = {path.get("id"): path for path in cls.cut.iter(SVG + "path")}
 
     def test_equal_drawn_widths_leave_twice_the_kerf(self):
@@ -106,3 +107,36 @@ class CouponTests(unittest.TestCase):
         self.assertEqual(
             clearances, list(map(Decimal, ("-0.10", "0.00", "0.10", "0.20", "0.30", "0.40")))
         )
+
+    def test_preview_uses_cut_paths_at_millimetre_scale(self):
+        self.assertEqual(self.preview.tag, SVG + "svg")
+        self.assertEqual(self.preview.get("width"), "128mm")
+        self.assertEqual(self.preview.get("height"), "56mm")
+        self.assertEqual(self.preview.get("viewBox").split(), ["0", "0", "128", "56"])
+
+        parents = {child: parent for parent in self.preview.iter() for child in parent}
+        for identifier, cut_path in self.contours.items():
+            preview_path = self.preview.find(f".//{SVG}path[@id='{identifier}']")
+            self.assertIsNotNone(preview_path)
+            self.assertEqual(preview_path.get("d"), cut_path.get("d"))
+            self.assertEqual(parents[preview_path].get("transform"), "translate(0 14)")
+
+        bar = self.preview.find(f".//{SVG}path[@id='scale-bar']")
+        self.assertIsNotNone(bar)
+        horizontal = re.search(r"M\s+([.\d]+)\s+[.\d]+\s+H\s+([.\d]+)", bar.get("d"))
+        self.assertIsNotNone(horizontal)
+        left, right = map(Decimal, horizontal.groups())
+        self.assertEqual(right - left, 10)
+
+    def test_preview_labels_each_slot_with_clearance_and_drawn_width(self):
+        expected = {
+            "clearance-labels": ["−0.10", "0.00", "+0.10", "+0.20", "+0.30", "+0.40"],
+            "slot-width-labels": ["9.50", "9.60", "9.70", "9.80", "9.90", "10.00"],
+        }
+        for group, labels in expected.items():
+            with self.subTest(group=group):
+                items = self.preview.findall(f".//{SVG}g[@id='{group}']/{SVG}text")
+                self.assertEqual([item.text for item in items], labels)
+                self.assertEqual(
+                    [Decimal(item.get("x")) for item in items], [14, 28, 42, 56, 70, 84]
+                )
