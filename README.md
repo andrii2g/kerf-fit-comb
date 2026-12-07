@@ -17,7 +17,7 @@ Omit `--output-dir` to write both files to the current directory. The generator 
 - The cut file contains two closed centreline contours at millimetre scale. [coupon.cut.svg](examples/coupon.cut.svg)
 - The browser preview shows the same contours at the same scale with clearance labels and a 10 mm scale bar. [coupon.preview.svg](examples/coupon.preview.svg)
 
-![Kerf Fit Comb preview showing the six slots, clearance labels, and test key](examples/coupon.preview.svg)
+![Browser preview of the six-slot comb, clearance labels, test key, and 10 mm scale bar](docs/images/coupon-preview.png)
 
 ## Predicted fit
 
@@ -37,6 +37,8 @@ Clearance is the predicted slot width minus the predicted tab width. Negative cl
 ## Optional physical cut
 
 Import the cut file at 1:1 and check that the drawn comb measures 90 × 24 mm. Select centreline cutting with machine kerf compensation disabled. Cut the comb and key from the same sheet. Keep the sheet's top face up and orient the slots as shown in the preview, then try the key from left to right. The actual fit will depend on the material and cutting settings.
+
+![Top-view diagram showing the test key sliding into the slot with 0.40 mm of predicted total clearance](docs/images/key-fit.svg)
 
 ## Run the tests
 

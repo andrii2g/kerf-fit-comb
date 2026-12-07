@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="454" viewBox="0 0 860 454" role="img" aria-labelledby="title description">
+  <title id="title">Sliding the test key into the reference slot</title>
+  <desc id="description">A top view shows the test key above the rightmost of six open slots. The key slides straight into the slot in the plane of the sheet. The idealized 9.80 mm tab and 10.20 mm slot leave 0.40 mm of total clearance.</desc>
+  <rect width="860" height="454" fill="#f7faf9"/>
+
+  <g fill="#173c34" font-family="system-ui, sans-serif">
+    <text x="70" y="72" font-size="36" font-weight="700">Slide the key into the slot</text>
+    <text x="70" y="119" font-size="27">9.80 mm tab · 10.20 mm slot</text>
+    <text x="70" y="158" font-size="27" font-weight="650">+0.40 mm idealized total clearance</text>
+  </g>
+
+  <!-- The profiles use eight SVG units per millimetre and a 0.20 mm centred kerf. -->
+  <rect x="669.2" y="223.8" width="81.6" height="64" fill="#e1f5eb"/>
+  <path id="comb" d="M 70.8 223.8
+    H 111.2 V 287.8 H 188.8 V 223.8 H 222.8 V 287.8 H 301.2 V 223.8
+    H 334.4 V 287.8 H 413.6 V 223.8 H 446 V 287.8 H 526 V 223.8
+    H 557.6 V 287.8 H 638.4 V 223.8 H 669.2 V 287.8 H 750.8 V 223.8
+    H 789.2 V 414.2 H 70.8 Z"
+    fill="#e1eeeb" stroke="#24574e" stroke-width="2" stroke-linejoin="round"/>
+  <path id="key" d="M 630.8 48.8 H 789.2 V 127.2 H 749.2 V 175.2 H 670.8 V 127.2 H 630.8 Z"
+    fill="#d0e7de" stroke="#24574e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 669.2 223.8 V 287.8 H 750.8 V 223.8 M 710 188 V 213 M 703 206 L 710 213 717 206"
+    fill="none" stroke="#16674f" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="710" y="341" text-anchor="middle" fill="#173c34" font-family="system-ui, sans-serif"
+    font-size="23" font-weight="600">Reference</text>
+</svg>
