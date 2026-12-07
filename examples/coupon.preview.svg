@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128mm" height="56mm" viewBox="0 0 128 56" role="img" aria-labelledby="preview-title preview-description">
+  <title id="preview-title">Kerf Fit Comb</title>
+  <desc id="preview-description">Six open slots and one test key at the same millimetre scale. Predicted total clearances appear above drawn slot widths.</desc>
+  <rect width="128" height="56" fill="#ffffff" />
+  <g stroke-width="0.24" stroke-linejoin="round" transform="translate(0 14)" fill="#e1eeeb" stroke="#24574e">
+    <path id="comb" d="M 4 4 H 9.25 V 12 H 18.75 V 4 H 23.20 V 12 H 32.80 V 4 H 37.15 V 12 H 46.85 V 4 H 51.10 V 12 H 60.90 V 4 H 65.05 V 12 H 74.95 V 4 H 79.00 V 12 H 89.00 V 4 H 94 V 28 H 4 Z" />
+    <path id="key" d="M 104 10 H 109.00 V 4 H 119.00 V 10 H 124 V 20 H 104 Z" />
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="2.7" fill="#284842">
+    <text font-size="4.5" font-weight="700" x="4" y="7.5">Kerf Fit Comb</text>
+    <text x="4" y="12.5">Centreline cuts · 0.20 mm assumed kerf</text>
+    <g text-anchor="middle">
+      <g font-size="3.2" font-weight="700" id="clearance-labels">
+        <text x="14" y="33">−0.10</text>
+        <text x="28" y="33">0.00</text>
+        <text x="42" y="33">+0.10</text>
+        <text x="56" y="33">+0.20</text>
+        <text x="70" y="33">+0.30</text>
+        <text x="84" y="33">+0.40</text>
+      </g>
+      <g id="slot-width-labels">
+        <text x="14" y="38">9.50</text>
+        <text x="28" y="38">9.60</text>
+        <text x="42" y="38">9.70</text>
+        <text x="56" y="38">9.80</text>
+        <text x="70" y="38">9.90</text>
+        <text x="84" y="38">10.00</text>
+      </g>
+      <text x="114" y="39">Test key</text>
+      <text x="114" y="43">10.00 mm tab</text>
+      <text x="117" y="54">10 mm</text>
+    </g>
+    <text x="4" y="48">Total clearance above · Drawn slot width below (mm)</text>
+  </g>
+  <path stroke-width="0.24" id="scale-bar" d="M 112 48 V 51 M 112 49.5 H 122 M 122 48 V 51" fill="none" stroke="#24574e" />
+</svg>

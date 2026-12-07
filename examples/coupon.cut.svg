@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128mm" height="32mm" viewBox="0 0 128 32">
+  <g stroke-width="0.01" fill="none" stroke="#000000">
+    <path id="comb" d="M 4 4 H 9.25 V 12 H 18.75 V 4 H 23.20 V 12 H 32.80 V 4 H 37.15 V 12 H 46.85 V 4 H 51.10 V 12 H 60.90 V 4 H 65.05 V 12 H 74.95 V 4 H 79.00 V 12 H 89.00 V 4 H 94 V 28 H 4 Z" />
+    <path id="key" d="M 104 10 H 109.00 V 4 H 119.00 V 10 H 124 V 20 H 104 Z" />
+  </g>
+</svg>
